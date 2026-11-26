@@ -1,0 +1,2 @@
+Put your photos here and name them day1.jpg, day2.jpg ... day12.jpg
+(or any names, as long as they match the "photo" lines in config.js).

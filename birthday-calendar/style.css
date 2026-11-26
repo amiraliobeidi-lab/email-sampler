@@ -1,0 +1,95 @@
+:root{
+  --shell:#7b4fd0;
+  --g0:#e8f5c8; --g1:#a8d08d; --g2:#4f8a5b; --g3:#1d3b3a;
+  font-family:"Press Start 2P","Courier New",monospace;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;min-height:100%}
+body{
+  background-color:#2a2440;
+  background-size:96px 96px;image-rendering:pixelated;
+  display:flex;justify-content:center;align-items:center;min-height:100vh;min-height:100dvh;padding:16px;
+}
+button{font:inherit;cursor:pointer;border:0;padding:0}
+
+/* ---------- the console ---------- */
+.gbc{
+  width:min(100%,400px);background:var(--shell);border-radius:18px 18px 60px 18px;
+  padding:14px 18px 22px;position:relative;
+  box-shadow:inset -4px -6px 0 rgba(0,0,0,.25),inset 4px 4px 0 rgba(255,255,255,.28),0 14px 0 rgba(0,0,0,.35);
+  color:#fff;
+}
+.top-strip{height:14px;border-bottom:2px solid rgba(0,0,0,.25);margin:0 -18px 10px;text-align:center;font-size:6px;letter-spacing:2px;opacity:.75}
+.bezel{background:#3a3550;border-radius:10px 10px 36px 10px;padding:16px 14px 14px 36px;position:relative}
+.power{position:absolute;left:5px;top:36%;width:28px;text-align:center}
+.power i{display:block;width:8px;height:8px;margin:0 auto 4px;border-radius:50%;background:#ff4040;box-shadow:0 0 8px #ff4040}
+.power small{font-size:4px;color:#aaa;display:block}
+.screen{
+  container-type:inline-size;width:100%;aspect-ratio:160/144;background:var(--g0);
+  border:3px solid #1b1830;position:relative;overflow:hidden;color:var(--g3);
+  image-rendering:pixelated;
+}
+.logo{margin:12px 0 4px 4px;font-size:10px;font-style:italic;letter-spacing:1px;text-shadow:2px 2px 0 rgba(0,0,0,.3)}
+.logo em{font-size:7px;font-style:normal;opacity:.8}
+.logo sup{font-size:6px;margin-left:3px;background:linear-gradient(90deg,#f33,#fc0,#3c3,#39f,#c3f);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+.controls{display:flex;justify-content:space-between;align-items:center;margin:16px 6px 0}
+.dpad{position:relative;width:96px;height:96px;display:grid;grid-template:repeat(3,1fr)/repeat(3,1fr)}
+.dpad button{background:#222;box-shadow:inset 0 -3px 0 #000,inset 0 2px 0 #555}
+.dpad button:active{transform:translateY(2px)}
+.dpad [data-k=up]{grid-area:1/2;border-radius:6px 6px 0 0}
+.dpad [data-k=left]{grid-area:2/1;border-radius:6px 0 0 6px}
+.dpad [data-k=right]{grid-area:2/3;border-radius:0 6px 6px 0}
+.dpad [data-k=down]{grid-area:3/2;border-radius:0 0 6px 6px}
+.dpad .hub{grid-area:2/2;background:#222}
+.ab{display:flex;gap:14px;transform:rotate(-20deg);margin-right:6px}
+.ab .round{width:46px;height:46px;border-radius:50%;background:#b0245a;color:#ffd0e0;font-size:12px;box-shadow:inset 0 -4px 0 rgba(0,0,0,.35),inset 0 3px 0 rgba(255,255,255,.3),0 3px 0 rgba(0,0,0,.35)}
+.ab .round:first-child{margin-top:22px}
+.ab .round:active{transform:translateY(2px)}
+.pills{display:flex;justify-content:center;gap:26px;margin-top:20px;transform:rotate(-20deg)}
+.pills button{background:none;color:#fff;font-size:6px;display:flex;flex-direction:column;align-items:center;gap:5px;text-shadow:1px 1px 0 rgba(0,0,0,.4)}
+.pills span{display:block;width:34px;height:10px;border-radius:5px;background:#555;box-shadow:inset 0 -2px 0 #222}
+.pills button:active span{transform:translateY(1px)}
+.speaker{position:absolute;right:20px;bottom:14px;display:flex;gap:4px;transform:rotate(-20deg)}
+.speaker i{display:block;width:4px;height:26px;border-radius:2px;background:rgba(0,0,0,.28)}
+
+/* ---------- screen content (sizes scale with screen width) ---------- */
+.view{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;padding:3cqw 4cqw;font-size:4cqw;line-height:1.5;text-align:center;gap:2cqw}
+.bar{width:calc(100% + 8cqw);margin:-3cqw -4cqw 0;background:var(--g3);color:var(--g0);padding:1.5cqw 3cqw;font-size:3.6cqw;display:flex;justify-content:space-between}
+.hint{margin-top:auto;font-size:2.8cqw;color:var(--g2)}
+.spr{width:12cqw;height:12cqw;image-rendering:pixelated;display:block}
+.spr.big{width:30cqw;height:30cqw;margin:1cqw 0}
+.small{font-size:3cqw}
+.blink{margin-top:auto;font-size:4cqw;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+
+.title{justify-content:center}
+.title .t1{font-size:8cqw;color:var(--g3)}
+.title .t2{font-size:7cqw;color:var(--g2)}
+.title .sprites{display:flex;gap:4cqw;margin:2cqw 0;animation:bob 1.2s steps(2) infinite}
+.title .sprites .spr{width:15cqw;height:15cqw}
+@keyframes bob{50%{transform:translateY(-1.5cqw)}}
+.title .for{font-size:4.2cqw}
+
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:2cqw;width:100%;margin-top:1cqw}
+.tile{position:relative;aspect-ratio:1;background:var(--g1);border:0.8cqw solid var(--g2);display:flex;align-items:center;justify-content:center;color:var(--g3)}
+.tile .spr{width:55%;height:55%}
+.tile .n{position:absolute;left:.6cqw;top:.2cqw;font-size:2.6cqw}
+.tile .tick{position:absolute;right:.4cqw;bottom:.4cqw;width:5cqw;height:5cqw;image-rendering:pixelated}
+.tile.sel{background:var(--g0);border-color:var(--g3);animation:pulse .8s steps(1) infinite}
+@keyframes pulse{50%{border-color:var(--g2)}}
+.tile.locked .spr{opacity:.65}
+.status{font-size:3.4cqw;margin-top:1cqw}
+
+.gift .verse{font-size:2.8cqw;line-height:1.6;color:var(--g2);margin-top:1cqw}
+.gift .gname{font-size:5cqw;color:var(--g3)}
+.blurb{font-size:3cqw;line-height:1.7}
+.videobox,.photobox{width:100%;flex:1;min-height:0;background:#000;border:.8cqw solid var(--g3);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.videobox video,.photobox img{width:100%;height:100%;object-fit:contain}
+.photobox{background:var(--g1);cursor:pointer}
+.photobox canvas.pix{width:100%;height:100%;object-fit:contain;image-rendering:pixelated}
+.placeholder{background:var(--g1);color:var(--g3);width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3cqw;font-size:3.4cqw}
+
+.toast{position:absolute;left:50%;bottom:9cqw;transform:translateX(-50%);background:var(--g3);color:var(--g0);padding:2cqw 4cqw;font-size:3.2cqw;white-space:nowrap}
+
+@media (prefers-reduced-motion:reduce){.blink,.sprites,.tile.sel{animation:none}}
