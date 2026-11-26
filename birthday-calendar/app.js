@@ -13,7 +13,7 @@
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   const ord = n => n + (["th","st","nd","rd"][(n % 100 > 10 && n % 100 < 14) ? 0 : (n % 10 < 4 ? n % 10 : 0)]);
   function dayDate(i) { const [y, m, d] = C.startDate.split("-").map(Number); return new Date(y, m - 1, d + i); }
-  function isUnlocked(i) { if (UNLOCK_ALL) return true; const t = new Date(); t.setHours(0,0,0,0); return t >= dayDate(i); }
+  function isUnlocked(i) { if (UNLOCK_ALL || C.unlockMode === "all") return true; const t = new Date(); t.setHours(0,0,0,0); return t >= dayDate(i); }
   const fmt = d => d.toLocaleDateString("en-US", { month: "short", day: "numeric" }).toUpperCase();
   let opened = [];
   try { opened = JSON.parse(localStorage.getItem(STORE) || "[]"); } catch (e) {}
@@ -105,7 +105,7 @@
         if (!C.pixelatePhotos) { box.appendChild(img); return; }
         const cv = document.createElement("canvas");
         cv.className = "pix";
-        const W = 80, H = Math.round(W * img.naturalHeight / img.naturalWidth);
+        const W = 112, H = Math.round(W * img.naturalHeight / img.naturalWidth);
         cv.width = W; cv.height = H;
         cv.getContext("2d").drawImage(img, 0, 0, W, H);
         box.appendChild(cv);
@@ -120,7 +120,7 @@
       img.src = d.photo;
       f.appendChild(box);
       f.appendChild(el("div", "blurb", d.caption || "A MEMORY OF US"));
-      hint(f, "B BACK  A DONE ♥");
+      hint(f, "TAP PHOTO: PIXEL/REAL");
     }
   }
   function placeholder(text) { const p = el("div", "placeholder"); p.appendChild(spriteCanvas("heart", "spr")); p.appendChild(el("div", "", text)); return p; }

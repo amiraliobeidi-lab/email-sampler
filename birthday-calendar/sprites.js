@@ -1,7 +1,7 @@
 // Tiny 10x10 pixel-art sprites. "." = transparent. Letters = colors in PALETTE.
 window.PALETTE = {
   r:"#e02e3c", p:"#ff8fb8", y:"#ffd23f", o:"#ff8c1a", g:"#3fae4b", d:"#1e6b34",
-  b:"#3b6fe0", w:"#ffffff", k:"#1c1c2e", n:"#8a5a2b", c:"#6fe3ff", v:"#8a4fd6", e:"#b0b0c0"
+  b:"#3b6fe0", w:"#ffffff", k:"#1c1c2e", n:"#8a5a2b", c:"#6fe3ff", v:"#8a4fd6", e:"#b0b0c0", a:"#6e6e82"
 };
 window.SPRITES = {
   heart:["..........",".rrr..rrr.","rrwrrrrrrr","rrrrrrrrrr","rrrrrrrrrr",".rrrrrrrr.","..rrrrrr..","...rrrr...","....rr....",".........."],
@@ -16,6 +16,16 @@ window.SPRITES = {
   gift:["..rr..rr..","...rrrr...","bbbbrrbbbb","bbbbrrbbbb","rrrrrrrrrr","bbbbrrbbbb","bbbbrrbbbb","bbbbrrbbbb","bbbbrrbbbb",".........."],
   moon:["...yyyy...","..yyy.....",".yyy......",".yyy......",".yyy......",".yyy......",".yyyy.....","..yyyyyy..","...yyyy...",".........."],
   ring:["....cc....","...cwwc...","....cc....","..yyyyyy..",".yy....yy.","yy......yy","y........y","yy......yy",".yy....yy.","..yyyyyy.."],
+  pigeon:["...eee....","..eeoee...","yeevveee..","..vggveeee","..eeeeeeee",".eeaaaaaee",".eeaaaaee.","..eeeeee..","...o..o...","..oo.oo..."],
+  texas:["..ooo.....","..ooo.....","..oooooo..","..ooooooo.","oooooooooo",".ooooowooo","..ooooooo.","...oooooo.","....ooooo.",".....ooo.."],
+  tower:["....vv....","...vvvv...","..vvvvvv..","..eeeeeey.","..eecceey.","..eeeeeyy.","..eeeeey..","..eeeeeyy.","..eeeeey..","..eeeeeyy."],
+  lily:["....pp....",".p..ww..p.","..pwwwwp..","ppwwoowwpp",".pwwoowwp.","..pwwwwp..",".p..ww..p.","....gg....","....gg....","...ggg...."],
+  daisy:["....ww....",".w..ww..w.","..wwwwww..","wwwwyywwww","wwwyyyywww","wwwyyyywww","wwwwyywwww","..wwwwww..","....gg....","....gg...."],
+  pumpkin:[".....nn...","..oooonoo.",".oooooooo.","oookoookoo","oooooooooo","ookkkkkkoo",".ooookooo.","..oooooo..","...oooo...",".........."],
+  egg:["....pp....","...pppp...","..pppppp..","..pyyyyp..",".pppppppp.",".pbpbpbpb.",".pppppppp.","..pyyyyp..","...pppp...",".........."],
+  tree:["....yy....","...dddd...","..dddrdd..","...dddd...","..dddddd..",".ddbddrdd.","..dddddd..",".dddddddd.","....nn....","....nn...."],
+  lemon:["...dddd...","..dddydd..",".dyddddyd.",".dddydddd.",".ddddddyd.","..ddyddd..","....nn....","....nn....","....nn....","...nnnn..."],
+  skull:["..wwwwww..",".wwwwwwww.","wwwwwwwwww","wkkwwwwkkw","wkrwwwwrkw","wwwwkkwwww",".wwwwwwww.","..wkwkwk..","..wwwwww..",".........."],
   lock:["...kkkk...","..k....k..","..k....k..","..k....k..",".eeeeeeee.",".eekkkkee.",".eekkkkee.",".eeeeeeee.",".eeeeeeee.",".........."],
   check:["..........","........gg",".......gg.","g.....gg..","gg...gg...",".gg.gg....","..ggg.....","...g......","..........",".........."]
 };
