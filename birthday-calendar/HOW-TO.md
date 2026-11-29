@@ -1,4 +1,4 @@
-# Your 12-Day Birthday Game Boy Calendar — Step by Step
+# Your 9-Day Birthday Game Boy Calendar — Step by Step
 
 No coding needed. You only ever edit **config.js**, and drop files into **photos/** and **videos/**.
 
@@ -10,12 +10,12 @@ Open `config.js` in any text editor (Notepad / TextEdit is fine). Change:
 Keep the "quotes" and commas exactly as they are.
 
 ## 2. Add your videos (photos are already in)
-- Videos: save as `videos/day1.mp4` … `videos/day12.mp4` (phone videos are fine; **under ~1 minute each** loads fastest).
-- Photos: already chosen from Lauren's folder (`photos/day1.jpg` … `day12.jpg`). To swap one, replace the file with the same name. They get an 8-bit look; tapping a photo shows the real one.
+- Videos: save as `videos/day1.mp4` … `videos/day9.mp4` (phone videos are fine; **under ~1 minute each** loads fastest).
+- Photos: already chosen from Lauren's folder (`photos/day1.jpg` … `day9.jpg`). To swap one, replace the file with the same name. They get an 8-bit look; tapping a photo shows the real one.
 - Missing a file? It shows "COMING SOON" — nothing breaks.
 
 ## 3. Preview it on your computer
-Double-click `index.html`. (To see all 12 days unlocked for testing, use the hosted link and add `?unlock=all` to the end.)
+Double-click `index.html`. (To see all 9 days unlocked for testing, use the hosted link and add `?unlock=all` to the end.)
 
 ## 4. Put it online so you can share it (free, ~2 minutes)
 1. Go to **https://app.netlify.com/drop** and make a free account.

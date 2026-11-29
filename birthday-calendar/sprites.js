@@ -1,7 +1,7 @@
 // Tiny 10x10 pixel-art sprites. "." = transparent. Letters = colors in PALETTE.
 window.PALETTE = {
   r:"#e02e3c", p:"#ff8fb8", y:"#ffd23f", o:"#ff8c1a", g:"#3fae4b", d:"#1e6b34",
-  b:"#3b6fe0", w:"#ffffff", k:"#1c1c2e", n:"#8a5a2b", c:"#6fe3ff", v:"#8a4fd6", e:"#b0b0c0", a:"#6e6e82"
+  b:"#3b6fe0", w:"#ffffff", k:"#1c1c2e", n:"#8a5a2b", c:"#6fe3ff", v:"#8a4fd6", e:"#b0b0c0", a:"#6e6e82", m:"#8a1f3d"
 };
 window.SPRITES = {
   heart:["..........",".rrr..rrr.","rrwrrrrrrr","rrrrrrrrrr","rrrrrrrrrr",".rrrrrrrr.","..rrrrrr..","...rrrr...","....rr....",".........."],
@@ -26,6 +26,14 @@ window.SPRITES = {
   tree:["....yy....","...dddd...","..dddrdd..","...dddd...","..dddddd..",".ddbddrdd.","..dddddd..",".dddddddd.","....nn....","....nn...."],
   lemon:["...dddd...","..dddydd..",".dyddddyd.",".dddydddd.",".ddddddyd.","..ddyddd..","....nn....","....nn....","....nn....","...nnnn..."],
   skull:["..wwwwww..",".wwwwwwww.","wwwwwwwwww","wkkwwwwkkw","wkrwwwwrkw","wwwwkkwwww",".wwwwwwww.","..wkwkwk..","..wwwwww..",".........."],
+  cami:["..........",".m......m.",".m......m.",".mm....mm.",".mmmmmmmm.",".mmmmmmmm.",".mmmmmmmm.",".mmmmmmmm.",".mmmmmmmm.","..mmmmmm.."],
+  tights:["..mmmmmm..","..mmmmmm..","..mmmmmm..","..mmmmmm..","..mmm.mm..","..mmm.mm..","..mmm.mm..","..mmm.mm..",".mmmm.mmm.",".mmmm.mmm."],
+  lotion:["...nnnn...","...nnnn...","..yyyyyy..",".yyyyyyyy.",".yywwwwyy.",".yywkkwyy.",".yywwwwyy.",".yyyyyyyy.",".yyyyyyyy.","..yyyyyy.."],
+  thighhigh:["...kwkwk..","...kkkkk..","...kkkkk..","...kkkkk..","...kkkkk..","...kkkkk..","...kkkkk..","...kkkkk..","...kkkkkk.","..kkkkkkk."],
+  socks:[".www..kkk.",".kkk..www.",".www..kkk.",".www..kkk.",".www..kkk.",".www..kkk.","wwwww.kkkk","wwwww.kkkk","wwwww.kkkk",".........."],
+  skort:["..........","..eeeeee..","..kkkkkk..",".kkkkkkkk.",".kkkkkkkk.","kkkkkkkkkk","kkkkkkkkkk","kkkkkkkkkk","..........",".........."],
+  bracelet:["..........","..yynwwy..",".n......n.","n........n","n........n","n........n","n........n",".n......n.","..wnyynw..",".........."],
+  advent:["rrrrrrrrrr","rwwrwwrwwr","rwwrwwrwwr","rrrrrrrrrr","rwwryyrwwr","rwwryyrwwr","rrrrrrrrrr","rwwrwwrwwr","rwwrwwrwwr","rrrrrrrrrr"],
   lock:["...kkkk...","..k....k..","..k....k..","..k....k..",".eeeeeeee.",".eekkkkee.",".eekkkkee.",".eeeeeeee.",".eeeeeeee.",".........."],
   check:["..........","........gg",".......gg.","g.....gg..","gg...gg...",".gg.gg....","..ggg.....","...g......","..........",".........."]
 };

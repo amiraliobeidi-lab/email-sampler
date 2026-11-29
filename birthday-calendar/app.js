@@ -33,6 +33,8 @@
   }
   const sfx = { move: () => beep(520, 40), ok: () => { beep(660, 70); beep(880, 90, 0.07); }, back: () => beep(330, 80), no: () => { beep(180, 120); }, win: () => [523,659,784,1047].forEach((f,i)=>beep(f,110,i*0.11)) };
 
+  const COLS = C.days.length <= 9 ? 3 : 4;
+
   // ---------- state ----------
   const S = { view: "title", sel: 0, day: 0, step: 0, real: false };
   function steps(i) {
@@ -59,8 +61,10 @@
 
   function grid() {
     const f = frame("grid");
-    f.appendChild(el("div", "bar", "12 DAYS OF GIFTS"));
+    f.appendChild(el("div", "bar", C.days.length + " DAYS OF GIFTS"));
     const g = el("div", "tiles");
+    g.style.gridTemplateColumns = "repeat(" + COLS + ",1fr)";
+    if (COLS === 3) g.style.width = "64%";
     C.days.forEach((d, i) => {
       const t = el("button", "tile" + (i === S.sel ? " sel" : "") + (isUnlocked(i) ? "" : " locked"));
       t.appendChild(spriteCanvas(isUnlocked(i) ? d.sprite : "lock", "spr"));
@@ -170,7 +174,7 @@
     if (S.view === "title") { if (k === "a") { S.view = "grid"; sfx.ok(); render(); } return; }
     if (S.view === "finale") { if (k === "a" || k === "b") { S.view = "grid"; sfx.ok(); render(); } return; }
     if (S.view === "grid") {
-      const cols = 4, n = C.days.length;
+      const cols = COLS, n = C.days.length;
       if (k === "left") S.sel = (S.sel + n - 1) % n;
       else if (k === "right") S.sel = (S.sel + 1) % n;
       else if (k === "up") S.sel = (S.sel - cols + n) % n;
