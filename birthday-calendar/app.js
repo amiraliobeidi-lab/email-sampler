@@ -38,7 +38,7 @@
   // ---------- state ----------
   const S = { view: "title", sel: 0, day: 0, step: 0, real: false };
   function steps(i) {
-    const d = C.days[i], s = ["gift", "video"];
+    const d = C.days[i], s = ["gift"];
     if (d.photo) s.push("photo");
     return s;
   }
@@ -88,19 +88,7 @@
       f.appendChild(spriteCanvas(d.sprite, "spr big"));
       f.appendChild(el("div", "gname", d.title));
       f.appendChild(el("div", "blurb", d.blurb));
-      hint(f, "A NEXT ► VIDEO");
-    } else if (kind === "video") {
-      const box = el("div", "videobox");
-      const v = document.createElement("video");
-      v.controls = true; v.playsInline = true; v.preload = "metadata";
-      if (d.video) {
-        v.src = d.video;
-        v.addEventListener("error", () => { box.innerHTML = ""; box.appendChild(placeholder("VIDEO COMING SOON")); });
-        box.appendChild(v);
-      } else box.appendChild(placeholder("VIDEO COMING SOON"));
-      f.appendChild(box);
-      f.appendChild(el("div", "blurb", "WHY I GOT IT & HOW IT MADE ME THINK OF YOU"));
-      hint(f, "B BACK  A NEXT");
+      hint(f, total > 1 ? "A NEXT ► PHOTO" : "A DONE ♥");
     } else if (kind === "photo") {
       const box = el("div", "photobox");
       const img = new Image();
@@ -136,7 +124,7 @@
     const row = el("div", "sprites");
     ["heart", "heart", "heart"].forEach(n => row.appendChild(spriteCanvas(n, "spr")));
     f.appendChild(row);
-    f.appendChild(el("div", "small", opened.length >= C.days.length ? C.endText + " - " + C.fromName : "SEE YOU TOMORROW ♥"));
+    f.appendChild(el("div", "small", opened.length >= C.days.length ? C.endText + " - " + C.fromName : "NOW PICK ANOTHER GIFT ♥"));
     f.appendChild(el("div", "blink", "PRESS A"));
     sfx.win();
   }
@@ -200,7 +188,6 @@
   document.querySelectorAll("[data-k]").forEach(b => b.addEventListener("click", () => press(b.dataset.k)));
   const keymap = { ArrowUp:"up", ArrowDown:"down", ArrowLeft:"left", ArrowRight:"right", Enter:"a", " ":"a", z:"a", x:"b", Escape:"b", Backspace:"b" };
   window.addEventListener("keydown", e => {
-    if (e.target && e.target.tagName === "VIDEO" && e.key === " ") return;
     const k = keymap[e.key]; if (k) { e.preventDefault(); press(k); }
   });
 

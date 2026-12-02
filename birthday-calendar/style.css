@@ -84,8 +84,8 @@ button{font:inherit;cursor:pointer;border:0;padding:0}
 .gift .verse{font-size:2.8cqw;line-height:1.6;color:var(--g2);margin-top:1cqw}
 .gift .gname{font-size:4.6cqw;color:var(--g3)}
 .blurb{font-size:3cqw;line-height:1.7}
-.videobox,.photobox{width:100%;flex:1;min-height:0;background:#000;border:.8cqw solid var(--g3);display:flex;align-items:center;justify-content:center;overflow:hidden}
-.videobox video,.photobox img{width:100%;height:100%;object-fit:contain}
+.photobox{width:100%;flex:1;min-height:0;background:#000;border:.8cqw solid var(--g3);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.photobox img{width:100%;height:100%;object-fit:contain}
 .photobox{background:var(--g1);cursor:pointer}
 .photobox canvas.pix{width:100%;height:100%;object-fit:contain;image-rendering:pixelated}
 .placeholder{background:var(--g1);color:var(--g3);width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3cqw;font-size:3.4cqw}
